@@ -3,5 +3,5 @@
 # jsonschema is imported by scripts that validate JSON contracts; PyYAML by
 # every sidecar. Optional runtime extras (transformers for the HHEM scorer)
 # are NOT installed in CI and are documented in scripts/nomos_hhem_scorer.py.
-PyYAML==6.0.3
+PyYAML==6.0.4
 jsonschema==4.26.0
